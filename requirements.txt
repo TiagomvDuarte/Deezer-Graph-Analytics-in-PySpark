@@ -1,0 +1,24 @@
+# Core Spark runtime. Use Python 3.10 or 3.11 for the local environment.
+pyspark>=3.5,<4.0
+graphframes-py==0.10.0
+pyarrow>=12
+
+# Data access and notebook execution
+requests
+tqdm
+jupyter
+ipykernel
+
+# DataFrames, statistics, and visualization
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+plotly
+kaleido==0.2.1
+
+# Graph analysis and visualization
+networkx==3.3
+python-louvain==0.16
+pyvis
